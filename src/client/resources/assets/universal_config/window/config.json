@@ -1,0 +1,60 @@
+{
+	"title": {
+		"translate": "universal_config.title"
+	},
+	"style": "material",
+	"width": 780,
+	"height": 480,
+	"padding": 12,
+	"content": {
+		"type": "row",
+		"gap": 16,
+		"children": [
+			{
+				"id": "mods",
+				"type": "panel",
+				"width": 210,
+				"align": "fill"
+			},
+			{
+				"type": "column",
+				"weight": 1,
+				"align": "fill",
+				"gap": 0,
+				"children": [
+					{
+						"id": "page",
+						"type": "panel",
+						"weight": 1
+					},
+					{
+						"type": "row",
+						"gap": 8,
+						"padding": 8,
+						"children": [
+							{
+								"id": "message",
+								"type": "label",
+								"color": "on_surface_variant",
+								"size": 12,
+								"max_lines": 2,
+								"weight": 1,
+								"text": {
+									"translate": "universal_config.hint"
+								}
+							},
+							{
+								"id": "reset",
+								"type": "button",
+								"variant": "text",
+								"text": {
+									"translate": "universal_config.reset_all"
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

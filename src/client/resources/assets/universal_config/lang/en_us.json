@@ -1,0 +1,18 @@
+{
+  "key.categories.universal_config": "Universal Config",
+  "key.universal_config.open": "Open Mod Settings",
+  "universal_config.title": "Mod Settings",
+  "universal_config.needs_window": "The settings window needs Universal Window.",
+  "universal_config.hint": "Changes are saved right away.",
+  "universal_config.saved": "Saved.",
+  "universal_config.range": "%s must be a number from %s to %s.",
+  "universal_config.client": "My settings",
+  "universal_config.server": "Server settings",
+  "universal_config.server.locked": "Only operators can change the server settings.",
+  "universal_config.server.missing": "This server does not have Universal Config, so its settings cannot be changed here.",
+  "universal_config.empty": "No mod has settings.",
+  "universal_config.pick": "Choose",
+  "universal_config.reset": "Default",
+  "universal_config.reset_all": "Reset all",
+  "universal_config.reset_all.confirm": "Reset all settings of %s?"
+}

@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "universal_config",
+	"version": "${version}",
+	"name": "Universal Config",
+	"description": "Keeps the settings of all mods in one place, with one window to change them.",
+	"authors": [
+		"Playverse"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "io.github.playverse.config.UniversalConfig",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "io.github.playverse.config.client.ConfigClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"universal_window": ">=1.3.0"
+	}
+}
