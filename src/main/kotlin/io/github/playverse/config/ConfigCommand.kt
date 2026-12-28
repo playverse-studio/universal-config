@@ -21,14 +21,13 @@ internal object ConfigCommand {
 
     fun register(dispatcher: CommandDispatcher<CommandSourceStack>) {
         // Forge Config API Port already has a /config.
-        val root = dispatcher.register(
+        dispatcher.register(
             literal("configs").executes(::open)
                 .then(literal("get").requires(::isOperator).then(mod().executes(::list).then(key().executes(::show))))
                 .then(literal("set").requires(::isOperator).then(mod().then(key().then(value().executes(::set)))))
                 .then(literal("reset").requires(::isOperator).then(mod().then(key().executes(::reset))))
                 .then(literal("reload").requires(::isOperator).executes(::reload))
         )
-        dispatcher.register(literal("설정").executes(::open).redirect(root))
     }
 
     private fun isOperator(source: CommandSourceStack) = source.hasPermission(2)
