@@ -14,7 +14,6 @@ import io.github.playverse.config.NumberKind
 import io.github.playverse.config.TextKind
 import io.github.playverse.config.ToggleKind
 import io.github.playverse.config.UniversalConfig.LOGGER
-import net.fabricmc.loader.api.FabricLoader
 import net.minecraft.resources.ResourceLocation
 import java.io.IOException
 import java.util.Collections
@@ -56,7 +55,7 @@ enum class ConfigSide {
  */
 open class Config(val modId: String, val side: ConfigSide) {
 
-    private val file = FabricLoader.getInstance().configDir.resolve("universal/$modId-${side.name.lowercase()}.json")
+    private val file = Platform.configDir().resolve("universal/$modId-${side.name.lowercase()}.json")
     private val mutableOptions = CopyOnWriteArrayList<Option<*>>()
     private var json = read()
 

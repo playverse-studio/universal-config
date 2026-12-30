@@ -11,16 +11,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			{
-				"value": "io.github.playverse.config.UniversalConfig",
-				"adapter": "kotlin"
-			}
+			"io.github.playverse.config.UniversalConfigFabric"
 		],
 		"client": [
-			{
-				"value": "io.github.playverse.config.client.ConfigClient",
-				"adapter": "kotlin"
-			}
+			"io.github.playverse.config.client.ConfigClientFabric"
 		]
 	},
 	"depends": {

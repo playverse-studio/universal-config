@@ -18,7 +18,6 @@ import io.github.playverse.config.api.Option
 import io.github.playverse.config.client.ConfigWindow.ServerAccess
 import io.github.playverse.window.api.Dialogs
 import io.github.playverse.window.api.Window
-import net.fabricmc.loader.api.FabricLoader
 import net.minecraft.client.resources.language.I18n
 import net.minecraft.locale.Language
 import net.minecraft.core.registries.BuiltInRegistries
@@ -38,7 +37,7 @@ private fun element(value: Any): JsonElement = when (value) {
     else -> error("Not JSON: $value")
 }
 
-internal fun titleOf(modId: String): String = translated("config.$modId.title") ?: FabricLoader.getInstance().getModContainer(modId).getOrNull()?.metadata?.name ?: modId
+internal fun titleOf(modId: String): String = translated("config.$modId.title") ?: Platform.name(modId)
 
 // I18n would treat a percent sign as a placeholder.
 private fun translated(key: String) = Language.getInstance().let { if (it.has(key)) it.getOrDefault(key) else null }
